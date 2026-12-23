@@ -40,3 +40,7 @@ validation-report.json
 
 # Folders to ignore
 node_modules
+
+# Quarto
+/.quarto/
+**/*.quarto_ipynb

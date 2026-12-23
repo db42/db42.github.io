@@ -1,0 +1,28 @@
+---
+title: "About"
+description-meta: "Dushyant Bansal, Director of Engineering at ThoughtSpot."
+toc: false
+---
+
+I'm Dushyant Bansal, Director of Engineering at ThoughtSpot, based in Bengaluru.
+I lead engineering for the Data pillar: a high-performance search engine, semantic modelling, and the engine that turns questions into SQL.
+
+I write about what I learn building AI and data systems.
+
+## Projects
+
+- [Omnispan](https://github.com/db42/omnispan) - a small lab for studying how LLM serving works, with a Rust admission-control engine in front of vLLM or MLX. I wrote about it in [this post](../posts/inside-a-serverless-inference-endpoint/index.md).
+- [FTrie](https://github.com/db42/ftrie) - a fast prefix search service for autocomplete, with optional replication.
+
+Older ones: [SidePanel](https://github.com/db42/SidePanel) (iOS side panel in Swift), [PySyncIt](https://github.com/db42/PySyncIt) (file sync over a local network) and [Nemo](https://github.com/db42/Nemo) (multi-tab browser for iOS).
+
+## Background
+
+Before ThoughtSpot I worked on WhatsApp at Facebook, led the iOS team at GoGoVan, and built mobile apps at Directi.
+
+I studied computer science at IIT Delhi (B.Tech and M.Tech).
+My thesis work on virtualization became a paper at ASPLOS 2013: [Efficient virtualization on embedded Power Architecture platforms](https://doi.org/10.1145/2451116.2451163).
+
+## Get in touch
+
+Find me on [LinkedIn](https://www.linkedin.com/in/dushyant37), [X](https://twitter.com/dushyant_db) and [Medium](https://dushyant37.medium.com), or write to <dushyant37@gmail.com>.

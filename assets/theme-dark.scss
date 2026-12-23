@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+
+$body-bg: #16191d;
+$body-color: #d5d9de;
+$link-color: #7fb0ea;
+$border-color: #343a41;
+$navbar-bg: #16191d;
+$navbar-fg: #d5d9de;
+$code-color: #e3a5c3;
+$code-bg: #23282e;
+$code-block-bg: #1e2227;
+
+/*-- scss:rules --*/
+
+// Dark scroll bars and form controls.
+html {
+  color-scheme: dark;
+}

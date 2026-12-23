@@ -1,0 +1,67 @@
+/*-- scss:rules --*/
+
+// Navigation bar: plain, with a thin line under it.
+.navbar {
+  border-bottom: 1px solid $border-color;
+}
+
+.navbar-title {
+  font-weight: 600;
+}
+
+// Keep lines short enough to read comfortably.
+#quarto-content main {
+  p,
+  li {
+    line-height: 1.65;
+  }
+
+  h2 {
+    margin-top: 2.5rem;
+  }
+}
+
+// Diagrams made of box characters need tight lines to join up.
+pre {
+  line-height: 1.35;
+}
+
+// Give plain code blocks the same box as highlighted ones.
+main pre:not(.sourceCode) {
+  padding: 0.75rem 1rem;
+  color: $body-color;
+  background-color: $code-block-bg;
+  border-radius: $border-radius;
+}
+
+// Post list: narrow date column, titles that stand out.
+.quarto-listing-default {
+  margin-top: 2.5rem;
+
+  .listing-title a {
+    font-weight: 600;
+  }
+
+  .listing-categories {
+    margin-top: 0.35rem;
+  }
+
+  @media (min-width: 768px) {
+    div.quarto-post .metadata {
+      flex: 0 0 6.5rem;
+    }
+  }
+}
+
+// Keep headings clear of the fixed bar when a link jumps to them.
+main section[id] {
+  scroll-margin-top: 5rem;
+}
+
+// Wide tables scroll inside the page on phones.
+@media (max-width: 767.98px) {
+  main table:not(.quarto-listing-table) {
+    display: block;
+    overflow-x: auto;
+  }
+}

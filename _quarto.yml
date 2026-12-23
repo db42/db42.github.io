@@ -1,0 +1,64 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - 404.qmd
+    - about/index.qmd
+    - archive/index.qmd
+    - "posts/**/index.md"
+    - "201[456]/**/index.md"
+  # Readers subscribed to the old feed address keep getting new posts.
+  post-render: cp _site/index.xml _site/atom.xml
+
+website:
+  title: "Dushyant Bansal"
+  description: "I write about what I learn building AI and data systems."
+  site-url: https://db42.github.io
+  favicon: assets/favicon.svg
+  image: assets/card.png
+  image-alt: "Dushyant Bansal. I write about what I learn building AI and data systems."
+  open-graph: true
+  twitter-card:
+    creator: "@dushyant_db"
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    left:
+      - text: Archive
+        href: archive/index.qmd
+      - text: About
+        href: about/index.qmd
+    right:
+      - icon: github
+        href: https://github.com/db42
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/dushyant37
+        aria-label: LinkedIn
+      - icon: twitter-x
+        href: https://twitter.com/dushyant_db
+        aria-label: X
+      - icon: rss
+        href: index.xml
+        aria-label: RSS feed
+  page-footer:
+    left: "© Dushyant Bansal"
+
+# Posts with "draft: true" stay out of the published site.
+draft-mode: gone
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/theme-light.scss, assets/theme.scss]
+      dark: [cosmo, assets/theme-dark.scss, assets/theme.scss]
+    respect-user-color-scheme: true
+    toc: true
+    toc-depth: 3
+    toc-title: Contents
+    code-copy: true
+    code-overflow: scroll
+    link-external-newwindow: false
+    canonical-url: true

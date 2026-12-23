@@ -1,0 +1,22 @@
+---
+title: "Dushyant Bansal"
+pagetitle: "Dushyant Bansal"
+description-meta: "I write about what I learn building AI and data systems."
+toc: false
+page-layout: article
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  fields: [date, title, description, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  feed:
+    title: "Dushyant Bansal"
+    type: full
+---
+
+I lead engineering for the Data pillar at ThoughtSpot, working on search, semantic modelling and turning questions into SQL.
+I write about what I learn building AI and data systems.
+[More about me](about/index.qmd).
