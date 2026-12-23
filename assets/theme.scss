@@ -21,6 +21,73 @@
   }
 }
 
+// Post header: summary, then author, date and tags on one quiet line,
+// with a rule that separates it all from the post itself.
+#title-block-header.quarto-title-block.default:has(.date) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid $border-color;
+
+  // Let the title and the tags be placed separately.
+  .quarto-title {
+    display: contents;
+  }
+
+  .title,
+  > div:has(> .description) {
+    flex: 0 0 100%;
+    margin: 0;
+  }
+
+  .description {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    color: $text-muted;
+  }
+
+  .quarto-title-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+    margin: 0;
+    font-size: 0.9rem;
+    color: $text-muted;
+
+    > div + div:has(.date)::before {
+      content: "\00b7";
+      margin: 0 0.5rem;
+    }
+
+    > div {
+      display: flex;
+    }
+
+    p {
+      margin: 0;
+    }
+  }
+
+  // Still read out by screen readers.
+  .quarto-title-meta-heading {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .quarto-categories {
+    order: 1;
+    margin: 0;
+    padding: 0;
+  }
+}
+
 // Diagrams made of box characters need tight lines to join up.
 pre {
   line-height: 1.35;
