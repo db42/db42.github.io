@@ -11,6 +11,7 @@ I write about what I learn building AI and data systems.
 
 ## Projects
 
+- [Scenedraw](https://scenedraw.app) - create multiple Excalidraw scenes and keep them synced in your own Google Drive.
 - [Omnispan](https://github.com/db42/omnispan) - a small lab for studying how LLM serving works, with a Rust admission-control engine in front of vLLM or MLX. I wrote about it in [this post](../posts/inside-a-serverless-inference-endpoint/index.md).
 - [FTrie](https://github.com/db42/ftrie) - a fast prefix search service for autocomplete, with optional replication.
 
